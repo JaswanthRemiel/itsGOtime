@@ -8307,10 +8307,6 @@
   ],
   "github projects": [
     {
-      "timestamp": "2026-07-15T22:12:25Z",
-      "up": true
-    },
-    {
       "timestamp": "2026-07-15T23:15:08Z",
       "up": true
     },
@@ -14065,6 +14061,10 @@
     {
       "timestamp": "2026-12-10T08:27:20Z",
       "up": true
+    },
+    {
+      "timestamp": "2026-12-11T01:54:27Z",
+      "up": true
     }
   ],
   "google": [
@@ -14078,10 +14078,6 @@
     }
   ],
   "portfolio": [
-    {
-      "timestamp": "2026-07-15T22:12:25Z",
-      "up": true
-    },
     {
       "timestamp": "2026-07-15T23:15:08Z",
       "up": true
@@ -19837,13 +19833,13 @@
     {
       "timestamp": "2026-12-10T08:27:19Z",
       "up": true
+    },
+    {
+      "timestamp": "2026-12-11T01:54:27Z",
+      "up": true
     }
   ],
   "sanjeevi porfolio": [
-    {
-      "timestamp": "2026-07-15T22:12:26Z",
-      "up": true
-    },
     {
       "timestamp": "2026-07-15T23:15:08Z",
       "up": true
@@ -25598,6 +25594,10 @@
     },
     {
       "timestamp": "2026-12-10T08:27:20Z",
+      "up": false
+    },
+    {
+      "timestamp": "2026-12-11T01:54:27Z",
       "up": false
     }
   ]
