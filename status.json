@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-26T14:51:17Z",
+  "generated_at": "2026-12-26T19:15:18Z",
   "results": [
     {
       "name": "portfolio",
       "url": "https://remiel.in",
-      "timestamp": "2026-12-26T14:51:16Z",
+      "timestamp": "2026-12-26T19:15:18Z",
       "up": true,
       "status": 200,
-      "latency_ms": 972
+      "latency_ms": 427
     },
     {
       "name": "github projects",
       "url": "https://github.remiel.in",
-      "timestamp": "2026-12-26T14:51:16Z",
+      "timestamp": "2026-12-26T19:15:18Z",
       "up": true,
       "status": 200,
-      "latency_ms": 81
+      "latency_ms": 175
     },
     {
       "name": "sanjeevi porfolio",
       "url": "https://sanjeevi.cv",
-      "timestamp": "2026-12-26T14:51:17Z",
+      "timestamp": "2026-12-26T19:15:18Z",
       "up": false,
       "status": 0,
-      "latency_ms": 10,
-      "error": "Get \"https://sanjeevi.cv\": dial tcp: lookup sanjeevi.cv on 127.0.0.100:53: no such host"
+      "latency_ms": 79,
+      "error": "Get \"https://sanjeevi.cv\": dial tcp: lookup sanjeevi.cv on 127.0.0.53:53: no such host"
     }
   ]
 }
